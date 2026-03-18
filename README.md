@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Joseph 👋
 
-<!--
-**TheIE/TheIE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Industrial Engineering student at Florida State University (Graduating 2026) with a Six Sigma Green Belt, transitioning into Data Analytics and Data Engineering. I specialize in bridging the gap between physical operations (supply chain, warehouse layout, ergonomics) and technical data solutions.
 
-Here are some ideas to get you started:
+### 🛠️ Tech & Tools
+* **Languages:** Python, SQL, C++
+* **Libraries:** Pandas, NumPy, Matplotlib, PuLP
+* **Methodologies:** Lean Six Sigma, Integer Linear Programming (ILP), Exploratory Data Analysis (EDA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+* Refining an Integer Linear Programming model for warehouse layout optimization.
+* Building an end-to-end Supply Chain Analytics dashboard using PostgreSQL and Tableau.
+
+### 📫 Let's Connect
+* www.linkedin.com/in/joseph-leyva-3059a6268
